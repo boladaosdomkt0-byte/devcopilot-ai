@@ -1,0 +1,6 @@
+{
+  "name": "DevCopilot AI",
+  "description": "Seu copiloto inteligente para programar melhor. Plataforma SaaS de IA especializada em programação com chat, geração de código, debug, explicação e tutoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
